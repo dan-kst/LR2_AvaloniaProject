@@ -62,6 +62,12 @@ public partial class ControlWindow : Window
     }
   }
 
+  private void OpenChart_Click(object? sender, RoutedEventArgs e)
+  {
+    var chartWin = new ChartWindow();
+    chartWin.Show(this);
+  }
+
   private void Close_Click(object? sender, RoutedEventArgs e)
   {
     GetMainApp()?.Close();

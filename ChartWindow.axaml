@@ -1,0 +1,6 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="LR2_AvaloniaProject.ChartWindow"
+        Title="Form 3">
+  <!-- Content is set in Code-behind to the custom control -->
+</Window>

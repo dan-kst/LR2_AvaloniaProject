@@ -25,6 +25,9 @@
                              Checked="Color_Checked"/>
             </StackPanel>
         </Border>
+
+        <Button Content="Show Chart (Form3)" Click="OpenChart_Click" 
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"/>
         
         <Button Content="Close App" Click="Close_Click" 
                 HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"/>
