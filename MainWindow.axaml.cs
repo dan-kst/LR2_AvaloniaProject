@@ -21,6 +21,14 @@ public partial class MainWindow : Window
     AnimationTimer = new DispatcherTimer();
     AnimationTimer.Tick += Timer_Tick;
     AnimationTimer.Interval = TimeSpan.FromMilliseconds(20);
+
+    // Launch Control Window immediately upon loading
+    Opened += (s, e) =>
+    {
+      AnimationTimer.Start();
+      var form2 = new ControlWindow();
+      form2.Show(this);
+    };
   }
 
   private void Timer_Tick(object? sender, EventArgs e)
